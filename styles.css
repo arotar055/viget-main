@@ -1,0 +1,30 @@
+.order-item {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    cursor: default;
+    position: relative;
+    max-width: 400px;
+    font-family: sans-serif;
+}
+
+/* стиль підказки */
+.order-tooltip {
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    top: 105%;
+    left: 0;
+    background: #333;
+    color: white;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 14px;
+    white-space: pre-line;
+    transition: 0.2s;
+    z-index: 10;
+}
+
+.order-item:hover .order-tooltip {
+    visibility: visible;
+    opacity: 1;
+}
